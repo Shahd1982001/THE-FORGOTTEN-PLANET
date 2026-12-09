@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-test
+.shots
+.DS_Store
+*.log
+
+# Generated test builds
+dist-*
